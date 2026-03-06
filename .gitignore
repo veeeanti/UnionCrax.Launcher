@@ -15,6 +15,6 @@ CMakeUserPresets.json
 x64/*
 Release/*
 bin/*
-build32/*
+build*/*
 ZERO_CHECK.dir/*
 ALL_BUILD.dir/*
