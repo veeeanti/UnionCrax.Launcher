@@ -9,10 +9,6 @@ add_executable(uc.launcher WIN32
     uc.launcher.rc
 )
 
-if(WIN64)
-    target_compile_definitions(uc.launcher PRIVATE -DPLATFORM_WINDOWS64)
-endif()
-
 set_target_properties(uc.launcher PROPERTIES
     RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin"
     WIN32_EXECUTABLE TRUE

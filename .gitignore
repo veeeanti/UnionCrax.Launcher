@@ -10,3 +10,11 @@ compile_commands.json
 CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
+*.vcxproj*
+*.sln
+x64/*
+Release/*
+bin/*
+build32/*
+ZERO_CHECK.dir/*
+ALL_BUILD.dir/*

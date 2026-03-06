@@ -1,12 +1,12 @@
 {
     "version": "2.0",
-    "configurations": [
+    "configurations": 
         {
-            "name": "x64-Debug",
+            "name": "x86-Debug",
             "generator": "Ninja",
             "configurationType": "Debug",
-            "architecture": "x64",
-            "inheritEnvironments": [ "msvc_x64" ],
+            "architecture": "x86",
+            "inheritEnvironments": [ "msvc_x86" ],
             "buildRoot": "${projectDir}\\out\\build\\${name}",
             "installRoot": "${projectDir}\\out\\install\\${name}",
             "cmakeCommandArgs": "",
@@ -14,11 +14,11 @@
             "ctestCommandArgs": ""
         },
         {
-            "name": "x64-Release",
+            "name": "x86-Release",
             "generator": "Ninja",
             "configurationType": "Release",
-            "architecture": "x64",
-            "inheritEnvironments": [ "msvc_x64" ],
+            "architecture": "x86",
+            "inheritEnvironments": [ "msvc_x86" ],
             "buildRoot": "${projectDir}\\out\\build\\${name}",
             "installRoot": "${projectDir}\\out\\install\\${name}",
             "cmakeCommandArgs": "",
